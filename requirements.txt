@@ -1,0 +1,22 @@
+# Core
+langgraph==1.0.8
+langgraph-prebuilt==1.0.7
+langchain-core==1.2.13
+langchain-google-genai==4.2.0
+google-genai==1.63.0
+
+# Browser automation
+playwright==1.49.1
+
+# Data validation
+pydantic==2.11.2
+pydantic-core==2.33.0
+
+# Utilities
+python-dotenv==1.1.0
+xxhash==3.6.0
+filetype==1.2.0
+
+# Dev / Testing
+pytest==9.0.2
+pytest-asyncio==0.24.0

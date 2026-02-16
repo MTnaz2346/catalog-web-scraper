@@ -1,0 +1,10 @@
+services:
+  course-agent:
+    build: .
+    container_name: course-catalogue-agent
+    env_file:
+      - .env
+    stdin_open: true   # allows input() to work for interactive mode
+    tty: true
+    volumes:
+      - ./output:/app/output   # mount for saving results locally
